@@ -1,4 +1,4 @@
-As you can see from the results below, the performance in ScalaRelational is significantly better than that of Slick. We will be adding additional tests and additional frameworks in the future.
+As you can see from the results below, the performance in ScalaRelational is significantly better than that of Slick. We will be adding additional tests and additional frameworks in the future. The srInsertMapper performance will be resolved when the code is replaced by usage of Macros in the near future.
 
 ![Slick Comparison 01](http://captiveimagination.com/download/SlickComparison01.png)
 
