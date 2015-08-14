@@ -1,6 +1,3 @@
-MariaDB setup for testing
-=========================
-
 Please make sure to install, securely configure, and start your MariaDB server.
 To create a new user `travis`, type the following after opening a mariadb console
 with `mysql -u root`:
