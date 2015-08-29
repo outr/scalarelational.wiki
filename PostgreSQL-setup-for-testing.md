@@ -6,6 +6,8 @@ To create a new `travis` user for PostgreSQL type:
 createuser -P -e travis
 ```
 
+When it asks for a password just leave it blank.
+
 It may be necessary to switch user to your `postgres` user before issuing the command.
 
 Issue the following commands to create the databases:
